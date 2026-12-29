@@ -1,0 +1,25 @@
+{
+  "name": "Orbit Store",
+  "payloads": [
+    {
+      "name": "Orbit Store 14.42 (Multi-FW)",
+      "filename": "orbit_store-14.42-multifw.elf",
+      "url": "https://github.com/fabiangold/orbit-14.xx/releases/download/v14.42-1.9.7/orbit_store-14.42-multifw.elf",
+      "description": "Orbit Store 1.9.7 rebuilt with a 14.42-capable SDK CRT. Works on FW 13.60 through 14.42.",
+      "version": "v1.9.7-14.42",
+      "category": "Utilities",
+      "checksum": "b638500ec3ea4733154be4ee85884219a724088c25c061cd11558f712bc87938",
+      "receiveProtocol": 1
+    },
+    {
+      "name": "Orbit Store 14.42 (Patched Stock ELF)",
+      "filename": "orbit_store-14.42.elf",
+      "url": "https://github.com/fabiangold/orbit-14.xx/releases/download/v14.42-1.9.7/orbit_store-14.42.elf",
+      "description": "Stock orbit_store.elf 1.9.7 with 14.42 kernel offsets patched (both CRT blocks).",
+      "version": "v1.9.7-14.42",
+      "category": "Utilities",
+      "checksum": "779f1c6a511748f25e4a1229c0a64a955997801c016c41dd94dbab64233bbac9",
+      "receiveProtocol": 1
+    }
+  ]
+}

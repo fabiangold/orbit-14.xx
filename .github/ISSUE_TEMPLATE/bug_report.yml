@@ -1,0 +1,32 @@
+name: Bug report
+description: Report a problem with Orbit Store on PS5 14.42
+labels: [bug]
+body:
+  - type: input
+    id: firmware
+    attributes:
+      label: PS5 firmware
+      placeholder: "14.42"
+    validations:
+      required: true
+  - type: input
+    id: artifact
+    attributes:
+      label: Which release asset are you using?
+      placeholder: "orbit_store-14.42.elf / PPSA99177-14.42.ffpkg / orbit_store-14.42-multifw.elf"
+    validations:
+      required: true
+  - type: input
+    id: kstuff
+    attributes:
+      label: kstuff-ng / ElKerninoStuff version
+      placeholder: "0.1.6"
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: What happens?
+      description: Include klog output (especially SIGILL / reason / rbx) and the contents of /data/orbit-store/startup-status.json if available.
+    validations:
+      required: true
